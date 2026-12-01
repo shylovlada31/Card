@@ -1,0 +1,260 @@
+.site-card:hover i {
+        transform: scale(1.2);
+    }
+
+    /* Футер */
+    footer {
+        margin-top: 20px;
+        font-size: 0.8rem;
+        color: #64748b;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        padding-top: 20px;
+    }
+
+    footer a {
+        color: #a855f7;
+        text-decoration: none;
+    }
+
+    footer a:hover {
+        text-decoration: underline;
+    }
+
+    /* Адаптивність */
+    @media (max-width: 480px) {
+        .card-container {
+            padding: 25px 15px;
+        }
+        h1 {
+            font-size: 1.8rem;
+        }
+        .sites-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+<div class="card-container">
+    <!-- Аватарка (можна замінити на фото або залишити круту іконку) -->
+    <div class="profile-img-container">
+        <i class="fa-solid fa-user-astronaut"></i>
+    </div>
+
+    <!-- Ім'я та статус -->
+    <h1>Влада</h1>
+    <div class="subtitle">Учень 11-Д класу</div>
+
+    <!-- Про мене та мої інтереси -->
+    <div class="about-section">
+        <h2><i class="fa-solid fa-address-card"></i> Коротко про мене</h2>
+        <p class="about-text">
+            Привіт! Я навчаюся в одинадцятому класі й активно готуюся до вступу. Цікавлюся сучасними технологіями, програмуванням та мрію створювати корисні цифрові продукти. У вільний час займаюся самоосвітою, спортом і досліджую можливості штучного інтелекту.
+        </p>
+        
+        <div class="interests-tags">
+            <span class="tag"><i class="fa-solid fa-code"></i> Веб-розробка</span>
+            <span class="tag"><i class="fa-solid fa-brain"></i> Штучний інтелект</span>
+            <span class="tag"><i class="fa-solid fa-gamepad"></i> Кіберспорт</span>
+            <span class="tag"><i class="fa-solid fa-book"></i> Саморозвиток</span>
+            <span class="tag"><i class="fa-solid fa-language"></i> Англійська</span>
+        </div>
+    </div>
+
+    <!-- Улюблені сайти для навчання -->
+    <div class="sites-section">
+        <h2><i class="fa-solid fa-graduation-cap"></i> Улюблені сайти для навчання</h2>
+        <div class="sites-grid">
+            <!-- Сайт 1 -->
+            <a href="https://prometheus.org.ua/" target="_blank" class="site-card">
+                <i class="fa-solid fa-rocket"></i>
+                <span>Prometheus</span>
+            </a>
+            <!-- Сайт 2 -->
+            <a href="https://www.khanacademy.org/" target="_blank" class="site-card">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Khan Academy</span>
+            </a>
+            <!-- Сайт 3 -->
+            <a href="https://www.duolingo.com/" target="_blank" class="site-card">
+                <i class="fa-solid fa-language"></i>
+                <span>Duolingo</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Контакти / Футер -->
+    <footer>
+        Створено з 💜 для уроку інформатики | 
+        <a href="https://github.com" target="_blank">Мій GitHub <i class="fa-brands fa-github"></i></a>
+    </footer>
+</div>
+<style>
+    /* Загальні стилі */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+        background: radial-gradient(circle at 10% 20%, rgb(18, 18, 32) 0%, rgb(33, 24, 61) 90%);
+        color: #ffffff;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        overflow-x: hidden;
+    }
+
+    /* Контейнер візитки */
+    .card-container {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 24px;
+        padding: 40px;
+        max-width: 700px;
+        width: 100%;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+        text-align: center;
+        animation: fadeIn 1s ease-out;
+    }
+
+    /* Анімація появи */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Аватар та заголовок */
+    .profile-img-container {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 20px;
+        background: linear-gradient(45deg, #a855f7, #6366f1);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 0 25px rgba(168, 85, 247, 0.4);
+    }
+
+    .profile-img-container i {
+        font-size: 50px;
+        color: #ffffff;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+        font-weight: 800;
+        margin-bottom: 5px;
+        background: linear-gradient(to right, #f43f5e, #a855f7, #6366f1);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+        color: #94a3b8;
+        margin-bottom: 30px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-weight: 600;
+    }
+
+    /* Секція "Про мене" */
+    .about-section {
+        margin-bottom: 35px;
+    }
+
+    .about-section h2, .sites-section h2 {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+        color: #f1f5f9;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .about-text {
+        color: #cbd5e1;
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    /* Теги інтересів */
+    .interests-tags {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .tag {
+        background: rgba(168, 85, 247, 0.15);
+        border: 1px solid rgba(168, 85, 247, 0.3);
+        color: #e9d5ff;
+        padding: 8px 16px;
+        border-radius: 50px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        transition: 0.3s;
+    }
+
+    .tag:hover {
+        background: rgba(168, 85, 247, 0.3);
+        transform: scale(1.05);
+    }
+
+    /* Улюблені сайти */
+    .sites-section {
+        margin-bottom: 30px;
+    }
+
+    .sites-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .site-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-radius: 16px;
+        padding: 18px;
+        text-decoration: none;
+        color: #ffffff;
+        transition: all 0.3s ease;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .site-card i {
+        font-size: 24px;
+        color: #38bdf8;
+        transition: transform 0.3s ease;
+    }
+
+    .site-card span {
+        font-size: 0.95rem;
+        font-weight: 600;
+    }
+
+    .site-card:hover {
+        background: rgba(56, 189, 248, 0.1);
+        border-color: rgba(56, 189, 248, 0.4);
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(56, 189, 248, 0.1);
+    }
